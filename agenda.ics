@@ -6,9 +6,9 @@ X-WR-TIMEZONE:Europe/Madrid
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:vicalvaro-empty-20261230@estatico
-DTSTART:20261230T090000Z
-DTEND:20261230T100000Z
+UID:vicalvaro-empty-20261231@estatico
+DTSTART:20261231T090000Z
+DTEND:20261231T100000Z
 SUMMARY:Suscripción Agenda Vicálvaro
 DESCRIPTION:Calendario sincronizado correctamente. Sin eventos planificados en el portal para el periodo actual.
 END:VEVENT
